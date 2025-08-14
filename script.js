@@ -259,9 +259,9 @@ class SubscriptionManager {
     }
 
     formatCurrency(amount) {
-        return new Intl.NumberFormat('en-US', {
+        return new Intl.NumberFormat('da-DK', {
             style: 'currency',
-            currency: 'USD'
+            currency: 'DKK'
         }).format(amount);
     }
 
